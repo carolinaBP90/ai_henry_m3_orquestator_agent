@@ -1,0 +1,37 @@
+FINANCE PAYROLL AND EXPENSES GUIDE
+
+Topic 1: Payroll is processed on the last business day of the month for most entities, though certain countries use biweekly schedules. Employees should review their payslips in the payroll portal and report discrepancies within five business days. Corrections reported after cutoff may be paid in the next cycle unless a legal or hardship exception is approved.
+
+Topic 2: Payroll discrepancies often involve overtime coding, unpaid leave, missing allowances, or bank account changes submitted too late. The employee should provide the affected pay period, expected amount, and any supporting HR or manager approval. Finance investigates with Payroll Operations and confirms whether the fix will be off-cycle or part of the next regular run.
+
+Topic 3: Off-cycle payroll is reserved for material underpayments, statutory deadlines, or approved emergency corrections. Requests must include documented approval from payroll leadership and, where relevant, HR confirmation. Minor adjustments are usually accumulated into the next regular payroll to reduce operational risk.
+
+Topic 4: Expense reports should be submitted within thirty days of the transaction date unless local tax rules require faster submission. Every line item must include a business purpose, correct cost center, receipt when required, and the original transaction currency. Reports missing mandatory information are returned to the employee for correction.
+
+Topic 5: Reimbursements are paid after the report reaches final approval and passes audit checks. Standard reimbursement timing is seven to ten business days after final approval, but cross-border payments may take longer depending on the banking route. Employees should not submit duplicate reports when payment appears delayed because that creates reconciliation problems.
+
+Topic 6: Meal expenses require attendee details when the expense involves clients, candidates, or cross-functional business discussions above the published threshold. Alcohol may be partially or fully non-reimbursable depending on region and policy. Employees must explain the business context clearly to avoid audit rejection.
+
+Topic 7: Travel expenses should use preferred booking channels whenever possible because negotiated rates and duty-of-care tracking depend on them. Out-of-policy bookings may still be reimbursed when the employee documents an operational justification such as urgent travel or unavailable inventory. Repeated non-compliance is reviewed by Finance and the employee's manager.
+
+Topic 8: Home office and wellness reimbursements follow category-specific limits and cannot be mixed under a single generic expense type. Employees should select the exact reimbursement type to ensure tax treatment is correct. Finance may reject claims submitted under the wrong category even if the receipt itself is valid.
+
+Topic 9: Corporate card charges must be reconciled within the statement deadline. Personal charges on a corporate card are prohibited unless specifically allowed by a regional exception process and promptly repaid. Unreconciled balances can trigger temporary card suspension.
+
+Topic 10: Bank account changes for payroll require secure verification because payroll fraud risk is significant. Employees are asked to submit updates through the approved self-service flow and may be contacted for secondary confirmation. Changes submitted after payroll cutoff will apply to the next payroll cycle.
+
+Topic 11: Bonus payments depend on company performance, individual performance, and plan eligibility rules. Finance calculates payout values after leadership approves the final funding pool, and Payroll applies the approved amounts with applicable withholding. Employees should not rely on manager estimates until official compensation letters are published.
+
+Topic 12: Stock-related taxable events may appear on payslips as separate lines depending on the equity plan and local tax requirements. Finance can explain the payroll tax treatment but cannot provide personal tax advice. Employees with cross-border situations are encouraged to consult an external advisor.
+
+Topic 13: Expense auditors check receipt clarity, duplicate submissions, policy compliance, and alignment between merchant, date, and claimed category. Missing or altered receipts may lead to denial and possible compliance review if the pattern repeats. Finance documents the rejection reason in the expense system comments.
+
+Topic 14: Per diem rules differ by country and trip type. Some regions reimburse actual meals only, while others use fixed daily allowances with caps or exclusions for provided meals. Travelers should read the regional travel appendix before booking.
+
+Topic 15: Candidate interview reimbursements require recruiter approval and must be submitted under the recruiting expense code rather than the employee's home department. Required documents include itinerary, receipts, candidate name or candidate ID, and the interview date. Finance may delay payment if the candidate details cannot be matched to an approved recruiting request.
+
+Topic 16: Severance payments, final commissions, and leave payouts are reviewed manually due to statutory and contractual complexity. Payroll coordinates with HR to confirm dates, formulas, deductions, and localized notice rules. Final calculations are not released until all required approvals are complete.
+
+Topic 17: Tax forms and payroll year-end documents are published electronically according to the statutory release calendar. Employees should download and retain their own copies because access may end after separation. Replacement requests outside the self-service window are handled by Payroll Operations.
+
+Topic 18: Expense fraud indicators include split transactions, repeated rounded amounts, suspicious merchants, altered receipts, and duplicate weekend claims without business justification. Finance reserves the right to audit historical reports when these patterns appear. Confirmed misconduct may be referred to HR and Compliance.

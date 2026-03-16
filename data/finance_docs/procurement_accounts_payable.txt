@@ -1,0 +1,37 @@
+FINANCE PROCUREMENT AND ACCOUNTS PAYABLE GUIDE
+
+Topic 1: Every supplier invoice must reference a valid purchase order unless the spend category is explicitly exempt under the no-PO list. Invoices without the required reference are placed on hold and returned to the requester or supplier for correction. Repeated non-compliance by a team can lead to procurement intervention.
+
+Topic 2: Purchase requests should be submitted before the vendor is engaged, not after services are delivered. The requester must provide business justification, budget owner approval, supplier details, and the expected contract value. Retroactive requests are reviewed more strictly because they weaken financial controls.
+
+Topic 3: Three-way matching compares purchase order, goods receipt or service confirmation, and supplier invoice before payment. If pricing, quantity, or currency does not align, Accounts Payable places the invoice in exception status. The requester or procurement owner must resolve the mismatch before the invoice can move to payment.
+
+Topic 4: Invoice payment terms are typically net thirty unless a negotiated contract says otherwise. Early payment discounts should be honored only when system controls and cash planning allow it. AP should not manually alter payment dates without documented approval.
+
+Topic 5: Supplier onboarding requires tax documentation, banking details, sanctions screening, and, in some cases, security or privacy review. Payments cannot be released to a vendor until onboarding is complete in the vendor master system. Requesters should allow sufficient lead time and avoid promising urgent payment before approval is confirmed.
+
+Topic 6: Banking detail changes for suppliers are high-risk events and require callback verification or an approved dual-control process. Email-only requests are not sufficient for changing remittance details. Suspicious requests must be escalated immediately as potential payment fraud.
+
+Topic 7: Reimbursement requests are different from supplier invoices and should not be processed through Accounts Payable when an employee expense workflow exists. Using the wrong channel creates tax, approval, and reporting issues. AP will reject misrouted employee reimbursement submissions.
+
+Topic 8: Credit notes should be matched against the original invoice or open balance before being applied. Requesters should specify whether the credit will offset a future invoice or requires cash refund. Unapplied credits distort aging and must be resolved during month-end close.
+
+Topic 9: Month-end close deadlines require requesters to confirm goods or services received before the cutoff. Accruals may be booked when the invoice has not yet arrived but the expense belongs to the closing period. Finance business partners rely on timely confirmations from budget owners to keep reporting accurate.
+
+Topic 10: Capital expenditures need asset classification review because laptops, office build-outs, and longer-lived software may require capitalization rather than immediate expensing. The requester should provide expected useful life, cost breakdown, and deployment date. Finance determines the accounting treatment in line with policy.
+
+Topic 11: Procurement approvals depend on spend amount, contract risk, and department budget ownership. Certain categories such as software, security tooling, and professional services may require legal, privacy, or IT review before PO creation. Budget approval alone is not enough for those categories.
+
+Topic 12: Rush payments are exceptional and usually limited to compliance risk, business continuity, or approved executive priority. The request must explain why standard terms cannot be met and who authorized the exception. AP may still refuse a rush payment if critical controls are missing.
+
+Topic 13: Duplicate invoice checks compare supplier, invoice number, amount, and date, but manual review is still required when vendors use inconsistent numbering. Requesters should not resubmit the same invoice to "speed things up" because that increases duplicate payment risk. If a vendor claims non-payment, AP should first verify payment status and remittance details.
+
+Topic 14: Travel agency and card provider invoices may use consolidated billing formats that reference multiple travelers or transactions. These invoices should include supporting breakdowns so the owning departments can code costs correctly. Missing allocation detail delays approval.
+
+Topic 15: Foreign currency invoices are recorded using the policy-defined exchange rate source for the posting date or payment date depending on the accounting treatment. Employees should not convert amounts manually in spreadsheet attachments unless specifically requested by Finance. Exchange differences are handled in the ERP, not by modifying the invoice total.
+
+Topic 16: Supplier statements are reconciled against the AP ledger when balances appear inconsistent. Open invoices, unapplied credits, and timing differences should be reviewed before confirming a dispute. Reconciliation notes should be kept with the vendor account for audit traceability.
+
+Topic 17: Procurement cards can be used only for approved low-value purchases and should not replace standard procurement for recurring or contract-based spend. Split transactions to avoid approval thresholds are prohibited. Repeated misuse may lead to card revocation and policy review.
+
+Topic 18: Invoices tied to terminated contracts require validation that the service period, deliverables, and termination terms still justify payment. AP may request confirmation from Legal, Procurement, or the contract owner before releasing funds. Paying beyond the contract end date without confirmation creates avoidable control risk.

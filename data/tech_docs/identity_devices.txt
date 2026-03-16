@@ -1,0 +1,37 @@
+IT IDENTITY AND DEVICES KNOWLEDGE BASE
+
+Topic 1: Password resets must be completed through the corporate identity portal whenever the employee still has access to multi-factor authentication. If both password and MFA are unavailable, the user must contact the service desk and complete identity verification before a temporary recovery path is issued. Shared credentials are prohibited under all circumstances.
+
+Topic 2: MFA resets require verification using manager confirmation, employee ID, or a pre-registered recovery method based on the identity policy. Help desk analysts should document the reason for the reset and the verification method used. Repeated reset requests in a short period should trigger a security review.
+
+Topic 3: New laptop provisioning begins once HR marks the worker record as ready for onboarding. Standard builds include endpoint protection, device management enrollment, VPN client, single sign-on tools, and approved productivity software. Requests for non-standard hardware require both manager and IT asset approval.
+
+Topic 4: Lost or stolen devices must be reported immediately through the security hotline or service desk. IT initiates remote lock or wipe procedures, disables high-risk sessions, and coordinates replacement hardware. Employees may be asked to provide the last known location and whether customer data might have been exposed.
+
+Topic 5: Company laptops should receive operating system updates within seven days of release for standard patches and within twenty-four hours for critical security fixes. Devices that remain non-compliant can be quarantined from VPN and SaaS applications until patched. Exceptions require Security approval and an expiration date.
+
+Topic 6: Local administrator access is restricted to approved engineering or IT roles with documented business need. Even when local admin is granted, users must not install unapproved software or disable endpoint security tooling. Temporary elevation requests expire automatically and are logged for audit review.
+
+Topic 7: Printer support is best-effort for office locations and is not available for home printers unless explicitly included in regional remote work policy. Users should try the approved print queue, restart the device, and verify network connectivity before opening a ticket. Persistent failures are routed to workplace technology support.
+
+Topic 8: Mobile device enrollment is mandatory for access to email, calendar, and collaboration apps on personal phones where the BYOD policy is active. The mobile management profile enforces screen lock, encryption, and remote wipe of corporate data. Refusal to enroll means the user must access those services from a managed laptop only.
+
+Topic 9: Email distribution lists are managed through the identity governance workflow and require an owner for moderation and membership review. Sensitive groups such as payroll or executive operations use restricted membership and periodic recertification. Orphaned groups may be frozen until a new owner is assigned.
+
+Topic 10: Shared mailboxes should be used only when a team function rather than a named person owns the communication channel. Access requests need manager approval and must be reviewed every quarter by the mailbox owner. Automatic forwarding from shared mailboxes to personal addresses is not allowed.
+
+Topic 11: Device returns on offboarding are scheduled by IT using the termination date provided by HR. Remote workers receive shipping instructions, return labels, and an asset checklist. Unreturned devices are escalated to HR and Finance according to the asset recovery policy.
+
+Topic 12: Software installation requests must reference a business need and confirm license availability. Applications that process customer data, browser automation, or local network traffic often require security review before approval. Unlicensed software discovered during audits may be removed without notice.
+
+Topic 13: Browser extensions are restricted because they can access customer data, tokens, and browsing history. Users should request only extensions that are business-critical and from verified publishers. Security can deny extensions that duplicate existing tools or create unnecessary data exposure.
+
+Topic 14: Endpoint antivirus alerts should not be ignored or dismissed by the end user. Users must disconnect from public networks if instructed and contact the security response queue immediately. IT documents the affected asset, detection name, isolation status, and remediation actions.
+
+Topic 15: File encryption is enforced automatically on managed laptops, but users still must store sensitive files only in approved locations. Downloading customer exports to local desktops is discouraged unless there is an approved operational reason. Temporary files should be deleted once the business task is complete.
+
+Topic 16: Conference room hardware incidents should include room name, issue type, affected peripherals, and whether a meeting is blocked. Users are encouraged to test meetings five minutes early and use the room quick guide posted near the device. Repeat issues in the same room are tracked for replacement planning.
+
+Topic 17: Access to production systems follows least-privilege principles and is granted only for roles with documented support or engineering responsibilities. Time-bound access is preferred for break-glass cases and must include a ticket reference. All production access reviews are subject to quarterly certification.
+
+Topic 18: If a device battery swells, overheats, or shuts down unexpectedly, the user should power it off and stop charging it immediately. IT will prioritize replacement and may request the device be isolated from normal office storage. Safety-related hardware incidents are treated as urgent regardless of the employee's role.

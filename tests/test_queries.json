@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the approval flow for changing my work schedule?",
+    "expected_category": "HR"
+  },
+  {
+    "question": "How many vacation days can I carry over into next year?",
+    "expected_category": "HR"
+  },
+  {
+    "question": "I forgot my password and MFA is failing. What should I do?",
+    "expected_category": "IT"
+  },
+  {
+    "question": "My company laptop battery drains in under one hour.",
+    "expected_category": "IT"
+  },
+  {
+    "question": "How long do payroll corrections take after reporting an issue?",
+    "expected_category": "FINANCE"
+  },
+  {
+    "question": "What receipts are mandatory for an international reimbursement?",
+    "expected_category": "FINANCE"
+  },
+  {
+    "question": "Where can managers find the onboarding checklist for new hires?",
+    "expected_category": "HR"
+  },
+  {
+    "question": "An invoice is blocked because the purchase order is missing.",
+    "expected_category": "FINANCE"
+  },
+  {
+    "question": "Slack keeps disconnecting after I rotate my VPN connection.",
+    "expected_category": "IT"
+  },
+  {
+    "question": "How do I request a reimbursement for a client dinner?",
+    "expected_category": "FINANCE"
+  }
+]

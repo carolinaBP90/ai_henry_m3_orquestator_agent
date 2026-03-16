@@ -1,0 +1,37 @@
+HR POLICY HANDBOOK
+
+Topic 1: Standard working hours are 9:00 to 18:00 local time unless the employee contract or manager-approved schedule states otherwise. Teams that support customers in different regions may operate staggered schedules, but every employee must publish their core collaboration window in the HRIS profile. Any recurring schedule deviation longer than two weeks requires manager approval and HR documentation.
+
+Topic 2: Flexible work schedules are allowed when business coverage is protected. Employees submit a schedule adjustment request through the HR portal and the manager reviews workload, customer impact, and handoff coverage before approval. HR records the approved pattern and reviews it again during the next quarterly workforce planning cycle.
+
+Topic 3: Vacation accrual is calculated monthly and appears on the payroll self-service page after each payroll close. Unused vacation can be carried over up to five business days into the next calendar year unless local law allows a higher limit. Employees must submit carryover exceptions before December 10 for approval by HR operations.
+
+Topic 4: Sick leave must be reported to the direct manager and People Operations before the start of the workday whenever possible. If an absence lasts longer than three consecutive business days, HR may request supporting medical documentation in line with local privacy rules. Managers should not collect diagnostic details and should only confirm the expected return date and coverage plan.
+
+Topic 5: Parental leave eligibility begins after the employee completes the minimum service period defined by local employment law or company policy, whichever is more generous. Employees should notify HR at least eight weeks in advance so payroll, benefits, and team capacity planning can be aligned. Leave plans, phased return, and benefits continuation are all documented in the formal leave case managed by HR.
+
+Topic 6: Bereavement leave provides paid time off for immediate family loss and unpaid discretionary time for extended family circumstances when approved by management. HR can help managers determine the correct leave code and whether local policy grants additional protected time. Travel-related exceptions should be noted in the leave request comments for payroll review.
+
+Topic 7: New hires must complete identity verification, tax forms, confidentiality agreements, and security awareness training within the first week of employment. Hiring managers own role-specific onboarding plans and must confirm system access, a 30-day learning plan, and a buddy assignment. HR audits onboarding completion every Friday and escalates missing tasks after seven days.
+
+Topic 8: Performance reviews run twice per year with calibration meetings held one week before rating publication. Managers submit self-review requests, document evidence, and finalize ratings using the performance platform. HR monitors rating distribution, promotion readiness, and documented development actions to reduce inconsistency across departments.
+
+Topic 9: Employees on performance improvement plans receive written expectations, milestone dates, and weekly review checkpoints. Managers must provide objective examples, measurable success criteria, and support resources such as training or mentoring. HR joins the launch meeting and monitors compliance with the plan timeline.
+
+Topic 10: Internal mobility is encouraged after twelve months in role unless a department-specific exception exists. Employees interested in transferring should first speak with their manager, then the recruiter or People Partner assigned to the target department. Compensation changes associated with the move are reviewed jointly by HR and Finance.
+
+Topic 11: Promotions require a documented business case, demonstrated scope expansion, and calibration approval. Managers submit evidence aligned to the career framework, including impact examples, peer collaboration, and leadership behaviors. HR validates internal equity before compensation adjustments are finalized.
+
+Topic 12: Compensation bands are reviewed annually using market benchmarks, geography adjustments, and internal equity analysis. Employees should not expect out-of-cycle base pay changes unless there is a promotion, job architecture change, or approved retention case. HR business partners coordinate with Finance before any exception is communicated.
+
+Topic 13: Time tracking is mandatory for hourly employees and project-billable roles. Corrections must be submitted before payroll cutoff on the second business day after month end. Late corrections may be paid in the next cycle unless local regulations require a manual off-cycle adjustment.
+
+Topic 14: Mandatory learning includes annual security, privacy, anti-harassment, and code of conduct training. Regional compliance modules may add local workplace safety or labor law topics. Failure to complete required learning by the deadline triggers manager reminders and may suspend access to certain internal systems.
+
+Topic 15: Remote work equipment stipends are administered through HR policy but reimbursed by Finance under the employee expense process. Eligible items include ergonomic chairs, external monitors, and basic peripherals up to the regional limit. Employees should retain receipts and confirm whether the item must be returned upon termination.
+
+Topic 16: Managers must document attendance issues using factual patterns rather than subjective interpretations. HR should be consulted before any written warning is issued to ensure consistency, fairness, and legal compliance. Repeated tardiness, unplanned absences, and failure to follow call-out procedures are handled through progressive discipline when appropriate.
+
+Topic 17: Exit procedures begin when the employee or company confirms the termination date in writing. HR coordinates offboarding paperwork, benefit notices, final pay review, and interview scheduling, while IT handles access removal and device recovery. Managers are responsible for transition notes and customer-facing handovers.
+
+Topic 18: Rehire eligibility depends on prior performance, policy adherence, and the reason for separation. HR records the eligibility decision in the HRIS at the time of offboarding. Former employees who were marked as ineligible cannot be advanced in recruiting without People leadership approval.

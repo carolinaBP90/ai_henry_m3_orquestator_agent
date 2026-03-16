@@ -1,0 +1,37 @@
+IT NETWORKING AND COLLABORATION GUIDE
+
+Topic 1: VPN failures should first be checked against the status page and the current patch level of the endpoint. Users must confirm they are connected to a stable network, restart the VPN client, and verify their system clock is accurate. If the issue persists, the ticket should include screenshots, region, and the exact error message.
+
+Topic 2: DNS-related access problems often appear after network switching, sleep recovery, or stale VPN sessions. Clearing the client resolver cache and reconnecting the VPN resolves many of these incidents. Users should avoid hardcoding IP addresses unless IT has approved a diagnostic exception.
+
+Topic 3: Slack outages are triaged by verifying the SaaS provider status, single sign-on health, and whether the issue is limited to one workspace or user group. If message sending is delayed but login works, the incident may be monitored rather than escalated immediately. Full login failure affecting multiple users is handled as a high-priority collaboration incident.
+
+Topic 4: Zoom and meeting platform issues should distinguish between account access, desktop client behavior, audio devices, and room hardware. Users should update the client before the meeting whenever prompted because outdated versions can break calendar integration or sign-in. Repeated crashes generate a diagnostics package that can be attached to the support ticket.
+
+Topic 5: Wi-Fi incidents in offices are investigated using location, floor, SSID, and time of day because congestion patterns matter. Users should test both corporate and guest networks when instructed by onsite support. Personal hotspots are acceptable for short-term continuity but should not be used for long-term customer meetings involving sensitive data.
+
+Topic 6: Shared drive access is managed through role-based groups rather than direct user permissions whenever possible. This makes onboarding, offboarding, and quarterly access reviews easier to maintain. Exceptions for direct access must include a documented owner and review date.
+
+Topic 7: Email quarantine notifications for phishing or suspicious attachments should not be bypassed by asking colleagues to forward the file directly. Security reviews the sender reputation, attachment type, and campaign indicators before releasing or blocking the message. Users who believe a message is legitimate should attach business context to the request.
+
+Topic 8: Service account creation requires a business owner, system scope, credential rotation plan, and approved storage location for secrets. Human login to service accounts is prohibited except in tightly controlled emergency procedures. Every service account must have a review owner and an expiration or recertification date.
+
+Topic 9: API token requests are processed similarly to service accounts and should use the smallest required scope. Tokens must be stored in an approved secret manager, not in local text files or chat tools. Compromised or exposed tokens should be revoked immediately and rotated before service is restored.
+
+Topic 10: Single sign-on application onboarding requires application owner details, metadata exchange, role mapping, and test user validation. IT verifies logout behavior, group sync, and fallback access methods before production cutover. Applications handling regulated or customer data are subject to additional security review.
+
+Topic 11: Ticket priorities are based on business impact, number of users affected, security implications, and available workarounds. A single executive outage can be high priority, but so can a widespread failure affecting many frontline teams. Users should include the operational consequence, not just the technical symptom, when filing the ticket.
+
+Topic 12: Incident bridges are created for high-severity outages involving authentication, network edge, endpoint fleet failures, or major SaaS disruptions. The incident commander owns communications cadence, action tracking, and stakeholder updates. Post-incident review notes are captured within two business days.
+
+Topic 13: Data loss prevention controls may block uploads or email attachments containing regulated patterns such as payment data or identification numbers. Users should not attempt repeated transfers after a block because this can create additional security alerts. Instead they should consult Security or use an approved secure transfer method.
+
+Topic 14: Repository access for engineers and analysts is managed through team groups and protected branch policies. Requests for elevated access must justify the repository, environment, and expected duration. Offboarding automatically removes inherited access but manual audit follow-up may be needed for exceptional permissions.
+
+Topic 15: Ticket closure requires a documented resolution summary and, when relevant, instructions for preventing recurrence. If the user cannot confirm immediately, the ticket may remain in pending status for the published period. Reopening a closed ticket is appropriate when the same root issue returns within the support warranty window.
+
+Topic 16: Laptop docking station issues are commonly caused by unsupported cables, outdated firmware, or power delivery mismatch. Users should test the dock with an approved cable and direct monitor connection before escalation. Replacement is considered after the standard troubleshooting steps fail.
+
+Topic 17: Archived collaboration channels can be restored only by workspace administrators or the designated channel owners depending on workspace policy. Requests should explain the business reason, expected duration, and whether historical content contains sensitive discussions. Restored channels may be re-archived automatically after the defined review period.
+
+Topic 18: Remote access to internal admin tools requires both VPN connectivity and a managed device posture check. If the posture check fails, users must remediate endpoint compliance issues such as missing encryption, outdated patches, or disabled security agents. Help desk cannot bypass posture controls without a security exception.
